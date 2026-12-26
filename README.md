@@ -12,7 +12,24 @@ Therefore, in `lv_conf.h`, `lv_mem_size` has been reduced from 64 KB to 48 KB, a
 The LVGL graphical interface is deferred during startup to address this RAM limitation; standard LVGL initialization might now function correctly
 
 Partition scheme set to "Huge App" to ensure the sketch can be loaded
+
 Settings (parameters/values) can be configured via a web page: Network "N2K_kompas_setup", password "kompas1234", default gateway 192.168.4.1
+To start webbpage connect settingspin to 0V at startup
 The S3 Mini requires reduced AP (Access Point) transmit power to prevent voltage dips
 
+LGFX_GCA9A01.hpp contains pinnumbers for display
 
+pinnumumbers used
+
+esp32 devboard
+i2c      sda 6 scl 7
+tx/rx    tx 1 rx 2
+settting 4 
+display  sclk 13, mosi 12,  dc 10,  cs 9,  rst 11
+
+
+esp32 s3 mini
+i2c      sda 21 scl 22
+tx/rx    tx 2 rx 15
+settting 4 
+display  sclk 18, mosi 23,  dc 17,  cs 5,  rst 16
