@@ -24,11 +24,8 @@ pinnumumbers used
 esp32 devboard
 
 i2c      sda 6 scl 7
-
 tx/rx    tx 1 rx 2
-
 settting 4 
-
 display  sclk 13, mosi 12,  dc 10,  cs 9,  rst 11
 
 
@@ -36,10 +33,7 @@ display  sclk 13, mosi 12,  dc 10,  cs 9,  rst 11
 esp32 s3 mini
 
 i2c      sda 21 scl 22
-
 tx/rx    tx 2 rx 15
-
 settting 4 
-
 display  sclk 18, mosi 23,  dc 17,  cs 5,  rst 16
 
