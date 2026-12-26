@@ -8,9 +8,9 @@ DFRobot library modified: delays removed, and I2C pin selection added. Do not up
 Heading calculated based on compass and gyroscope data (or compass only if no gyroscope is present). An offset for alignment correction is applied at the very final stage
 
 Web-based storage causes RAM shortages on standard ESP32 or S3 Mini boards (a deficit of 12 KB)
-
 Therefore, in `lv_conf.h`, `lv_mem_size` has been reduced from 64 KB to 48 KB, and `lv_layer_simple_buf_size` set to 4 KB (down from 24 KB)
 The LVGL graphical interface is deferred during startup to address this RAM limitation; standard LVGL initialization might now function correctly
+
 Partition scheme set to "Huge App" to ensure the sketch can be loaded
 Settings (parameters/values) can be configured via a web page: Network "N2K_kompas_setup", password "kompas1234", default gateway 192.168.4.1
 The S3 Mini requires reduced AP (Access Point) transmit power to prevent voltage dips
